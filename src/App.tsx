@@ -10,6 +10,7 @@ import TestRunner from "./pages/TestRunner";
 import TestCaseView from "./pages/TestCaseView";
 import Learning1 from "./pages/Learning1";
 import Learning2 from "./pages/Learning2";
+import Learning3 from "./pages/Learning3";
 
 const ProtectedRoute = ({ children }: { children: React.ReactNode }) => {
   const { isAuthenticated, isLoading } = useAuth();
@@ -32,6 +33,7 @@ function App() {
           <Route path="/register" element={<Register />} />
           <Route path="/learning1" element={<Learning1 />} />
           <Route path="/learning2" element={<Learning2 />} />
+          <Route path="/learning3" element={<Learning3 />} />
           <Route
             path="/"
             element={
