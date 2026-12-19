@@ -50,7 +50,7 @@ const Learning3 = () => {
 
     const objCopy = {};
     for (const key in obj) {
-      if (obj.hasOwnProperty(key)) {
+      if (Object.hasOwn(obj, key)) {
         objCopy[key] = deepClone(obj[key]);
       }
     }
