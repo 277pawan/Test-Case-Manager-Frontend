@@ -12,6 +12,8 @@ import Learning1 from "./pages/Learning1";
 import Learning2 from "./pages/Learning2";
 import Learning3 from "./pages/Learning3";
 import Learning4 from "./pages/Learning4";
+import Learning5 from "./pages/Learning5";
+import Learning6 from "./pages/Learning6";
 
 const ProtectedRoute = ({ children }: { children: React.ReactNode }) => {
   const { isAuthenticated, isLoading } = useAuth();
@@ -36,6 +38,8 @@ function App() {
           <Route path="/learning2" element={<Learning2 />} />
           <Route path="/learning3" element={<Learning3 />} />
           <Route path="/learning4" element={<Learning4 />} />
+          <Route path="/learning5" element={<Learning5 />} />
+          <Route path="/learning6" element={<Learning6 />} />
           <Route
             path="/"
             element={
