@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 function Learning6() {
   const [status, setStatus] = useState("Loading...");
 
-  const fetchWithRetry = async (url, retries = 3, delay = 1000) => {
+  const fetchWithRetry = async (url: string, retries = 3, delay = 1000) => {
     for (let attempt = 1; attempt <= retries; attempt++) {
       try {
         setStatus(`Attempt ${attempt} of ${retries}...`);
