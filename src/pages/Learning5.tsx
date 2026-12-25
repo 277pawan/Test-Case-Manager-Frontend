@@ -22,6 +22,7 @@ function Learning5() {
     const res = await fetch(
       `https://dummyjson.com/products?limit=10&skip=${skip}`,
     );
+
     const newData: Product = await res.json();
     setData((prev) => ({
       total: newData.total,

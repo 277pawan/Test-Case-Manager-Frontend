@@ -35,7 +35,7 @@ const Learning3 = () => {
     return objCopy;
   }
 
-  function deepClone(obj: any): any {
+  function deepClone(obj: unknown): any {
     if (obj === null || typeof obj !== "object") {
       return obj;
     }
